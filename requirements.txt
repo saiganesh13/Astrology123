@@ -1,5 +1,5 @@
 streamlit
-pandas
+pandas<3.0
 geopy
 astropy
 matplotlib
@@ -10,3 +10,4 @@ pyswisseph
 numpy<2.0.0
 uvicorn
 
+pyarrow<19
