@@ -5339,7 +5339,7 @@ def compute_chart(name, date_obj, time_str, lat, lon, tz_offset, max_depth, bc_m
         _ml_score = _nps_score_dict.get('Moon', 0.0)
         _ml_score = max(-100.0, min(100.0, _ml_score))
         _ml_breakdown = f"NPS Score = {_nps_score_dict.get('Moon', 0.0):.2f}"
-        _ml_notes = f"{"Waxing Moon (combust zone)" if paksha == "Shukla" else "Waning Moon"} (diff={_ml_diff:.1f}deg) — using NPS score"
+        _ml_notes = f"{'Waxing Moon (combust zone)' if paksha == 'Shukla' else 'Waning Moon'} (diff={_ml_diff:.1f}deg) — using NPS score"
         _ml_initial_debt_str = '-'
         _ml_remaining_debt_str = '-'
     else:
